@@ -1,0 +1,2 @@
+/*! © 2026 Engli.ship (yvztkn) · Tüm hakları saklıdır. İzinsiz kopyalanamaz, çoğaltılamaz, yayınlanamaz. */
+_E("F0ealHy2daYJR4cvGXWULsYInPwxFLuz/6i+crr1vZ1DRHxYAEtz0ZqMhmNqbt1cGS5YbfSj9kKbGbWXxY7ggpEIef4Jh/8Jv1JjSgwMHtaf4q7RfOFI/FwICuAxI1Y/kGUcNQsrg+lH7F/02PGFMx0YaS7ZTdoRJ7YNAXYOvTRI/Fcjhf/uu/xD3qFaJFVhBiD8FHHm8BM70nQM8KjbnrhDW9YIAsf7Wupy1Bomz+x+hQgvxxadbQ58lFAP6YzVHrAvFrP+ZXWZfpbmW727VOrzrnt2kS8yVL0t2AsLfwLnnBwBJIMzrS0=")
