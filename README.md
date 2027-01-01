@@ -2,4 +2,4 @@
 
 İngilizce öğrenme ve oyun uygulamasının yayın kopyası.
 
-© 2026 Engli.ship (yvztkn) · Tüm hakları saklıdır. İzinsiz kopyalanamaz.
+© 2027 Engli.ship (yvztkn) · Tüm hakları saklıdır. İzinsiz kopyalanamaz.
